@@ -1,0 +1,21 @@
+# Windows files
+desktop.ini
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
